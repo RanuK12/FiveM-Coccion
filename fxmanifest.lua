@@ -30,7 +30,7 @@ files {
     'locales/en.json',
     'locales/es.json'
 }
-dependencies {
-    ".esx",
-    ".qb-core"
+escrow_ignore {
+    'config.lua',
+    'shared/main.lua'
 }

@@ -1,0 +1,42 @@
+{
+  "name": "fivem-coccion",
+  "description": "Sistema de cocina premium para servidores FiveM RolePlay. Compatible con ESX y QB-Core. Incluye estaciones de cocina, recetas, niveles de experiencia y entrega de platos.",
+  "author": "Ranuk IT Solutions",
+  "version": "1.0.0",
+  "category": "Scripts",
+  "tags": [
+    "fivem",
+    "roleplay",
+    "cooking",
+    "esx",
+    "qbcore",
+    "restaurant"
+  ],
+  "frameworks": [
+    "esx",
+    "qb-core"
+  ],
+  "price": 0,
+  "currency": "USD",
+  "download_url": "https://github.com/RanuK12/fivem-coccion/releases/latest/download/fivem-coccion.zip",
+  "documentation_url": "https://github.com/RanuK12/fivem-coccion#readme",
+  "support_url": "https://github.com/RanuK12/fivem-coccion/issues",
+  "license": "MIT",
+  "preview_image": "preview.jpg",
+  "files": [
+    "fxmanifest.lua",
+    "manifest.json",
+    "config.lua",
+    "locales/en.json",
+    "locales/es.json",
+    "client/main.lua",
+    "server/main.lua",
+    "shared/main.lua",
+    "sql/install.sql",
+    "README.md"
+  ],
+  "requirements": {
+    "fx_version": "cerulean",
+    "game": "gta5"
+  }
+}
